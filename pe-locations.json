@@ -153409,13 +153409,12 @@
     "appleCompanyId": "1447521398695506944",
     "attire": "Casual",
     "brandReference": 2062845903,
-    "c_displayDescription": "Wintergarden Bluewater Shopping Centre",
+    "c_displayDescription": "If you’re making a day of it at Bluewater, you’ll find us in Wintergarden, right in the thick of it. With over 250 shops to explore, it’s a handy shopping pit stop, and we’re also right next to the children’s play area, perfect if you have little ones in tow.",
     "c_displayName": "Wintergarden Bluewater Shopping Centre",
     "c_facebookWebsiteOverride": "https://locations.pizzaexpress.com/wintergarden-bluewater-shopping-centre?utm_source=GMB&utm_medium=Website&utm_campaign=GMB-WEB-3493-wintergarden-bluewater-shopping-centre",
     "c_facilitiesPfM": [
       "Baby Facilities",
       "Collection",
-      "Delivery",
       "Disabled Access",
       "Disabled Toilet",
       "Pizza Making Parties",
@@ -153574,7 +153573,6 @@
       "longitude": 0.278380006551743
     },
     "closed": false,
-    "deliveryUrl": "https://order.pizzaexpress.com/delivery",
     "description": "PizzaExpress Greenhithe pizzeria is packed with pizzazz and only the freshest and perfectly sourced ingredients will do. Every dish is made with care - and flair. Discover seasonal showstoppers like Dynamite Dough Balls on our new summer menu.",
     "displayCoordinate": {
       "latitude": 51.4390533008479,
@@ -153787,10 +153785,7 @@
       }
     ],
     "pickupAndDeliveryServices": [
-      "In-Store Pickup",
-      "Curbside Pickup",
-      "Delivery",
-      "No-Contact Delivery"
+      "In-Store Pickup"
     ],
     "priceRange": "$$",
     "reservationUrl": {
@@ -153800,7 +153795,6 @@
     },
     "services": [
       "Reservation",
-      "Delivery",
       "Collection",
       "Click & Collect",
       "Dine-in",
@@ -153846,7 +153840,7 @@
     "appleCompanyId": "1447521398695506944",
     "attire": "Casual",
     "brandReference": 2062845903,
-    "c_displayDescription": "Leeds The Springs Shopping Centre",
+    "c_displayDescription": "The Springs is the perfect destination for a day out, bringing shopping, big-screen entertainment and leisure together in one handy spot. Right among it all, you’ll find our spacious restaurant, ideal for taking a break between browsing the shops or grabbing a bite before settling in for a film.",
     "c_displayName": "Leeds The Springs Shopping Centre",
     "c_facebookWebsiteOverride": "https://locations.pizzaexpress.com/leeds-the-springs-shopping-centre?utm_source=GMB&utm_medium=Website&utm_campaign=GMB-WEB-3494-leeds-the-springs-shopping-centre",
     "c_facilitiesPfM": [
@@ -154045,6 +154039,48 @@
           }
         ]
       },
+      "holidayHours": [
+        {
+          "date": "2026-12-24",
+          "openIntervals": [
+            {
+              "end": "21:00",
+              "start": "11:30"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "isClosed": true
+        },
+        {
+          "date": "2026-12-26",
+          "openIntervals": [
+            {
+              "end": "20:00",
+              "start": "11:30"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "openIntervals": [
+            {
+              "end": "21:00",
+              "start": "11:30"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "openIntervals": [
+            {
+              "end": "21:00",
+              "start": "11:30"
+            }
+          ]
+        }
+      ],
       "monday": {
         "openIntervals": [
           {
@@ -154277,13 +154313,63 @@
     "appleCompanyId": "1447521398695506944",
     "attire": "Casual",
     "brandReference": 2062845903,
-    "c_displayDescription": "London Brunswick Centre",
+    "c_contentBlocks": {
+      "contentBlocks": [
+        {
+          "cTA1": {
+            "label": "Terms & conditions",
+            "link": "https://www.pizzaexpress.com/terms-and-conditions/brunswick-giveaway",
+            "linkType": "URL"
+          },
+          "colourScheme": "White",
+          "description": {
+            "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>To celebrate the opening of our brand new London Brunswick Centre restaurant, we’re giving away 200 Margherita pizzas for collection between 2-4pm on Tuesday 8th December 2026. Make sure you come early, we have a feeling they won’t be around for long!</span></p>",
+            "json": {
+              "root": {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "detail": 0,
+                        "format": 0,
+                        "mode": "normal",
+                        "style": "",
+                        "text": "To celebrate the opening of our brand new London Brunswick Centre restaurant, we’re giving away 200 Margherita pizzas for collection between 2-4pm on Tuesday 8th December 2026. Make sure you come early, we have a feeling they won’t be around for long!",
+                        "type": "text",
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr",
+                    "format": "",
+                    "indent": 0,
+                    "type": "paragraph",
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "format": "",
+                "indent": 0,
+                "type": "root",
+                "version": 1
+              }
+            }
+          },
+          "image": {
+            "alternateText": "PizzaExpress Margherita",
+            "height": 500,
+            "url": "https://a.mktgcdn.com/p/hoAPBpXf4KH0APwjEJ6bpfiGSXmBYdvmywaT0mhYYzM/758x500.jpg",
+            "width": 758
+          },
+          "title": "Free Pizzas for Brunswick Centre"
+        }
+      ]
+    },
+    "c_displayDescription": "Right in the heart of Bloomsbury, our Brunswick Centre restaurant is surrounded by plenty to see and do. Just across from Russell Square and less than 10 minutes from the British Museum, it’s perfectly placed for a pit stop between lectures, exploring the sights or browsing the shops.",
     "c_displayName": "London Brunswick Centre",
     "c_facebookWebsiteOverride": "https://locations.pizzaexpress.com/london-brunswick-centre?utm_source=GMB&utm_medium=Website&utm_campaign=GMB-WEB-3495-london-brunswick-centre",
     "c_facilitiesPfM": [
       "Baby Facilities",
       "Collection",
-      "Delivery",
       "Disabled Access",
       "Disabled Toilet",
       "Pizza Making Parties",
@@ -154442,7 +154528,6 @@
       "longitude": -0.12721000611782074
     },
     "closed": false,
-    "deliveryUrl": "https://order.pizzaexpress.com/delivery",
     "description": "PizzaExpress London pizzeria is packed with pizzazz and only the freshest and perfectly sourced ingredients will do. Every dish is made with care - and flair. Discover seasonal showstoppers like Dynamite Dough Balls on our new summer menu.",
     "displayCoordinate": {
       "latitude": 51.52364872710974,
@@ -154653,10 +154738,7 @@
       }
     ],
     "pickupAndDeliveryServices": [
-      "In-Store Pickup",
-      "Curbside Pickup",
-      "Delivery",
-      "No-Contact Delivery"
+      "In-Store Pickup"
     ],
     "priceRange": "$$",
     "reservationUrl": {
@@ -154670,7 +154752,6 @@
     },
     "services": [
       "Reservation",
-      "Delivery",
       "Collection",
       "Click & Collect",
       "Dine-in",
