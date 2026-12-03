@@ -143177,8 +143177,8 @@
       "url": "http://www.pizzaexpress.com/?utm_source=GMB-FTM"
     },
     "geocodedCoordinate": {
-      "latitude": 51.4506626,
-      "longitude": 0.0565675
+      "latitude": 51.450729,
+      "longitude": 0.0565312
     },
     "googleAccountId": "107656944914058295004",
     "googleCid": "2188072265389109083",
@@ -154376,9 +154376,9 @@
       "WiFi"
     ],
     "c_facilitiesPhotoPfm": {
-      "height": 680,
-      "url": "https://a.mktgcdn.com/p/Zi-zLcxuQY-5dTModif8Sq9cSSJvVwGnv49lib5GBiU/829x680.jpg",
-      "width": 829
+      "height": 3946,
+      "url": "https://a.mktgcdn.com/p/M-AjoP8E8h65x33TnCjtvTeHidwk05jCJxgedbhRJaA/5919x3946.jpg",
+      "width": 5919
     },
     "c_googleMenuWebsiteOverride": "https://www.pizzaexpress.com/restaurant-menu/london-brunswick-centre?utm_source=GMB&utm_medium=Menu&utm_campaign=GMB-MEN-3495",
     "c_googleOrderWebsiteOverride": "https://order.pizzaexpress.com/collection/menu/3495?utm_source=GMB&utm_medium=Order&utm_campaign=GMB-ORD-3495",
@@ -154405,47 +154405,11 @@
         "name": "New Year's Day"
       }
     ],
-    "c_infoBanner": {
-      "colour": "Yellow",
-      "description": {
-        "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>We are opening in the Brunswick Centre Thursday 3rd December. Book your spot now.</span></p>",
-        "json": {
-          "root": {
-            "children": [
-              {
-                "children": [
-                  {
-                    "detail": 0,
-                    "format": 0,
-                    "mode": "normal",
-                    "style": "",
-                    "text": "We are opening in the Brunswick Centre Thursday 3rd December. Book your spot now.",
-                    "type": "text",
-                    "version": 1
-                  }
-                ],
-                "direction": "ltr",
-                "format": "",
-                "indent": 0,
-                "type": "paragraph",
-                "version": 1
-              }
-            ],
-            "direction": "ltr",
-            "format": "",
-            "indent": 0,
-            "type": "root",
-            "version": 1
-          }
-        }
-      },
-      "title": "Coming soon..."
-    },
     "c_menuDescription": "The home of the famous authentic Romana pizza. Made the Roman way for bigger flavour.",
     "c_menuTitle": "Our menu",
     "c_meta": {
-      "description": "Visit our restaurant in PizzaExpress London Brunswick Centre when you fancy irresistible Italian food. Enjoy freshly made pizza, delicious dough balls and more.",
-      "title": "Italian Restaurant London Brunswick Centre | PizzaExpress"
+      "description": "Visit PizzaExpress at the Brunswick Centre in Bloomsbury, near Russell Square and the British Museum. Enjoy delicious pizza in the heart of London.",
+      "title": "PizzaExpress Brunswick Centre | Pizza Restaurant Bloomsbury"
     },
     "c_ordering": {
       "collection": {
@@ -154474,9 +154438,9 @@
     },
     "c_pagesGallery": [
       {
-        "height": 680,
-        "url": "https://a.mktgcdn.com/p/Zi-zLcxuQY-5dTModif8Sq9cSSJvVwGnv49lib5GBiU/829x680.jpg",
-        "width": 829
+        "height": 3959,
+        "url": "https://a.mktgcdn.com/p/FaRqoYkCyM6n9sOHuhkQkQSRU9O8tGetkF-vkv3N-S0/5938x3959.jpg",
+        "width": 5938
       }
     ],
     "c_uniqueFooterLinks": [
@@ -154576,7 +154540,6 @@
           }
         ]
       },
-      "reopenDate": "2026-12-03",
       "saturday": {
         "openIntervals": [
           {
@@ -154658,7 +154621,6 @@
         "width": 700
       }
     },
-    "mainPhone": "+442081044060",
     "mealsServed": [
       "Lunch",
       "Dinner"
@@ -154734,6 +154696,62 @@
           "height": 4649,
           "url": "https://a.mktgcdn.com/p/5aKw4vP-4I7JV4wDzQtq0wOMuYg8UHaca4jRXsiLlwY/6923x4649.jpg",
           "width": 6923
+        }
+      },
+      {
+        "description": "PizzaExpress Brunswick Centre Exterior",
+        "image": {
+          "height": 3778,
+          "url": "https://a.mktgcdn.com/p/MK80oIktj2_St0ceqXEa0-Tfx-ScWsKUYIyAuSwybB0/5667x3778.jpg",
+          "width": 5667
+        }
+      },
+      {
+        "description": "PizzaExpress Brunswick Centre Exterior",
+        "image": {
+          "height": 3636,
+          "url": "https://a.mktgcdn.com/p/N8W_YmBvRycx93fDVOo_rsiwZKQx9TRzzReqJTV0LC0/5455x3636.jpg",
+          "width": 5455
+        }
+      },
+      {
+        "description": "PizzaExpress Brunswick Centre Interior",
+        "image": {
+          "height": 4021,
+          "url": "https://a.mktgcdn.com/p/Uw1mmd2g_BrAiAOFUk5hyuIpW4OeOgEW8d3FTzPeQdc/6031x4021.jpg",
+          "width": 6031
+        }
+      },
+      {
+        "description": "PizzaExpress Brunswick Centre Interior",
+        "image": {
+          "height": 3959,
+          "url": "https://a.mktgcdn.com/p/FaRqoYkCyM6n9sOHuhkQkQSRU9O8tGetkF-vkv3N-S0/5938x3959.jpg",
+          "width": 5938
+        }
+      },
+      {
+        "description": "PizzaExpress Brunswick Centre Interior",
+        "image": {
+          "height": 3946,
+          "url": "https://a.mktgcdn.com/p/M-AjoP8E8h65x33TnCjtvTeHidwk05jCJxgedbhRJaA/5919x3946.jpg",
+          "width": 5919
+        }
+      },
+      {
+        "description": "PizzaExpress Brunswick Centre Interior",
+        "image": {
+          "height": 3837,
+          "url": "https://a.mktgcdn.com/p/LpulIt1jWTmmNnK7hLo-yQhNSLoYX6x5GskfG4Fj1rc/5756x3837.jpg",
+          "width": 5756
+        }
+      },
+      {
+        "description": "PizzaExpress Brunswick Centre Interior",
+        "image": {
+          "height": 4047,
+          "url": "https://a.mktgcdn.com/p/H3810Owrw69j3CbOA6Lr2BEZPAZJv_P-MnzFj5k3maM/6071x4047.jpg",
+          "width": 6071
         }
       }
     ],
