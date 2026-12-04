@@ -42271,44 +42271,6 @@
         "name": "New Year's Day"
       }
     ],
-    "c_infoBanner": {
-      "colour": "Yellow",
-      "description": {
-        "html": "<p style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative; text-align: center;\" dir=\"ltr\"><span>Please note, we’re closed for refurbishment from Monday 13th April to Monday 27th April to give this pizzeria some pizzazz.</span></p>",
-        "json": {
-          "root": {
-            "children": [
-              {
-                "children": [
-                  {
-                    "detail": 0,
-                    "format": 0,
-                    "mode": "normal",
-                    "style": "",
-                    "text": "Please note, we’re closed for refurbishment from Monday 13th April to Monday 27th April to give this pizzeria some pizzazz.",
-                    "type": "text",
-                    "version": 1
-                  }
-                ],
-                "direction": "ltr",
-                "format": "center",
-                "indent": 0,
-                "type": "paragraph",
-                "version": 1
-              }
-            ],
-            "direction": "ltr",
-            "format": "",
-            "indent": 0,
-            "type": "root",
-            "version": 1
-          }
-        }
-      },
-      "hide": false,
-      "showUntil": "2026-04-27",
-      "title": "Booking Information"
-    },
     "c_menuDescription": "The home of the famous authentic Romana pizza. Made the Roman way for bigger flavour.",
     "c_menuTitle": "Our menu",
     "c_meta": {
@@ -180665,8 +180627,6 @@
       "Baby Facilities",
       "Collection",
       "Delivery",
-      "Disabled Access",
-      "Disabled Toilet",
       "Outdoor Dining",
       "Pizza Making Parties",
       "WiFi"
@@ -180701,6 +180661,43 @@
         "name": "New Year's Day"
       }
     ],
+    "c_infoBanner": {
+      "colour": "Yellow",
+      "description": {
+        "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>Unfortunately our accessible toilet is out of order, please contact the Pizzeria Manager for further details.</span></p>",
+        "json": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Unfortunately our accessible toilet is out of order, please contact the Pizzeria Manager for further details.",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        }
+      },
+      "hide": false,
+      "title": "Booking Information"
+    },
     "c_menuDescription": "The home of the famous authentic Romana pizza. Made the Roman way for bigger flavour.",
     "c_menuTitle": "Our menu",
     "c_meta": {
