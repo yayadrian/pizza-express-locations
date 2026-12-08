@@ -66794,13 +66794,13 @@
       "region": "Greater London"
     },
     "androidAppUrl": "https://play.google.com/store/apps/details?id=com.pizzaexpress.appv2&hl=en_GB",
-    "appleBusinessDescription": "This holiday season, we're adding festive flourishes to everything we do. A flurry of Gran Milano here, a drizzle of truffle oil there, a prosecco toast raised to those you love the most. Because the most wonderful time of year deserves a little flair.  Book now at PizzaExpress London Clerkenwell Road.",
+    "appleBusinessDescription": "This holiday season, we're adding festive flourishes to everything we do. A flurry of Gran Milano here, a drizzle of truffle oil there, a prosecco toast raised to those you love the most. Because the most wonderful time of year deserves a little flair.  Book now at PizzaExpress London Clerkenwell Road- Closed.",
     "appleBusinessId": "1556803643224489984",
     "appleCompanyId": "1447521398695506944",
     "attire": "Casual",
     "brandReference": 2062845905,
     "c_displayDescription": "Join us for a relaxing meal , our stylish and elegant restaurant is a great meeting place for city workers and locals.",
-    "c_displayName": "London Clerkenwell Road",
+    "c_displayName": "London Clerkenwell Road- Closed",
     "c_facebookWebsiteOverride": "https://www.pizzaexpress.com/clerkenwell-road?utm_source=GMB&utm_medium=Website&utm_campaign=GMB-WEB-3203-clerkenwell-road",
     "c_facilitiesPfM": [
       "Baby Facilities",
@@ -66847,6 +66847,71 @@
         "name": "New Year's Day"
       }
     ],
+    "c_infoBanner": {
+      "colour": "Yellow",
+      "description": {
+        "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>Our London Clerkenwell Road pizzeria is permanently closed. Our closest open pizzeria is </span><a href=\"https://locations.pizzaexpress.com/london-st-pauls\" rel=\"noopener\" style=\"color: rgb(33, 111, 219); text-decoration: none;\"><span>London St Pauls</span></a><span>.</span></p>",
+        "json": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Our London Clerkenwell Road pizzeria is permanently closed. Our closest open pizzeria is ",
+                    "type": "text",
+                    "version": 1
+                  },
+                  {
+                    "children": [
+                      {
+                        "detail": 0,
+                        "format": 0,
+                        "mode": "normal",
+                        "style": "",
+                        "text": "London St Pauls",
+                        "type": "text",
+                        "version": 1
+                      }
+                    ],
+                    "direction": "ltr",
+                    "format": "",
+                    "indent": 0,
+                    "rel": "noopener",
+                    "type": "link",
+                    "url": "https://locations.pizzaexpress.com/london-st-pauls",
+                    "version": 1
+                  },
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": ".",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": "ltr",
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        }
+      },
+      "title": "Customer Information"
+    },
     "c_menuDescription": "The home of the famous authentic Romana pizza. Made the Roman way for bigger flavour.",
     "c_menuTitle": "Our menu",
     "c_meta": {
@@ -66934,7 +66999,7 @@
       "longitude": -0.1023631
     },
     "closed": false,
-    "description": "This holiday season, we're adding festive flourishes to everything we do. A flurry of Gran Milano here, a drizzle of truffle oil there, a prosecco toast raised to those you love the most. Because the most wonderful time of year deserves a little flair.  Book now at PizzaExpress London Clerkenwell Road.",
+    "description": "This holiday season, we're adding festive flourishes to everything we do. A flurry of Gran Milano here, a drizzle of truffle oil there, a prosecco toast raised to those you love the most. Because the most wonderful time of year deserves a little flair.  Book now at PizzaExpress London Clerkenwell Road- Closed.",
     "facebookCoverPhoto": {
       "height": 443,
       "url": "http://a.mktgcdn.com/p/XwQTTcMWLSuaRB_wtFqyr_PnCyHQq_r7nnWFYeX-oJM/720x443.jpg",
@@ -66976,12 +67041,7 @@
     "googleWebsiteOverride": "https://locations.pizzaexpress.com/london-clerkenwell-road?utm_source=GMB&utm_medium=Website&utm_campaign=GMB-WEB-3203",
     "hours": {
       "friday": {
-        "openIntervals": [
-          {
-            "end": "22:00",
-            "start": "11:30"
-          }
-        ]
+        "isClosed": true
       },
       "holidayHours": [
         {
@@ -66998,12 +67058,7 @@
         },
         {
           "date": "2026-12-31",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
+          "isClosed": true
         },
         {
           "date": "2027-01-01",
@@ -67011,52 +67066,22 @@
         }
       ],
       "monday": {
-        "openIntervals": [
-          {
-            "end": "21:30",
-            "start": "11:30"
-          }
-        ]
+        "isClosed": true
       },
       "saturday": {
-        "openIntervals": [
-          {
-            "end": "22:00",
-            "start": "11:30"
-          }
-        ]
+        "isClosed": true
       },
       "sunday": {
-        "openIntervals": [
-          {
-            "end": "21:00",
-            "start": "11:30"
-          }
-        ]
+        "isClosed": true
       },
       "thursday": {
-        "openIntervals": [
-          {
-            "end": "21:30",
-            "start": "11:30"
-          }
-        ]
+        "isClosed": true
       },
       "tuesday": {
-        "openIntervals": [
-          {
-            "end": "21:30",
-            "start": "11:30"
-          }
-        ]
+        "isClosed": true
       },
       "wednesday": {
-        "openIntervals": [
-          {
-            "end": "21:30",
-            "start": "11:30"
-          }
-        ]
+        "isClosed": true
       }
     },
     "id": "3203",
@@ -146175,8 +146200,8 @@
       "url": "https://www.pizzaexpress.com/"
     },
     "geocodedCoordinate": {
-      "latitude": 52.0642557,
-      "longitude": -1.3341794
+      "latitude": 52.0644202,
+      "longitude": -1.3342567
     },
     "googleAccountId": "107656944914058295004",
     "googleCid": "11833807393193730072",
