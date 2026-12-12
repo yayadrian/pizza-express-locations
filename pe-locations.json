@@ -108315,7 +108315,7 @@
       "region": "Greater London"
     },
     "androidAppUrl": "https://play.google.com/store/apps/details?id=com.pizzaexpress.appv2&hl=en_GB",
-    "appleBusinessDescription": "This holiday season, we're adding festive flourishes to everything we do. A flurry of Gran Milano here, a drizzle of truffle oil there, a prosecco toast raised to those you love the most. Because the most wonderful time of year deserves a little flair.  Book now at PizzaExpress London Brent Cross Shopping Centre.",
+    "appleBusinessDescription": "This holiday season, we're adding festive flourishes to everything we do. A flurry of Gran Milano here, a drizzle of truffle oil there, a prosecco toast raised to those you love the most. Because the most wonderful time of year deserves a little flair.  Book now at PizzaExpress Hendon Brent Cross Shopping Centre.",
     "appleBusinessId": "1556803643224489984",
     "appleCompanyId": "1447521398695506944",
     "attire": "Casual",
@@ -108327,7 +108327,7 @@
     },
     "c_deliveryModuleTitle": "Delivery",
     "c_displayDescription": "PizzaExpress Brent Cross is conveniently located in the bustling food hall on Level 0 of the Brent Cross Shopping Centre. Whether you're refuelling from a day of shopping or enjoying a family meal together after visiting The Beach at Brent Cross  we've got something on the menu for everyone. Enjoy the icons you know and love like Dough Balls  American Hot or the Sloppy Giuseppe  as well as vegan or gluten-free options  and lighter dishes such as the Leggera. Not to mention signature cocktails  unmissable desserts and the children's Piccolo menu. With free parking at the centre and a 15 minute walk from both Hendon Central and Brent Cross Underground station  the pizzeria is easily accessible.",
-    "c_displayName": "London Brent Cross Shopping Centre",
+    "c_displayName": "Hendon Brent Cross Shopping Centre",
     "c_facebookWebsiteOverride": "https://www.pizzaexpress.com/brent-cross?utm_source=GMB&utm_medium=Website&utm_campaign=GMB-WEB-3335-brent-cross",
     "c_facilitiesPfM": [
       "Baby Facilities",
@@ -108456,7 +108456,7 @@
       "longitude": -0.22822999954223633
     },
     "closed": false,
-    "description": "This holiday season, we're adding festive flourishes to everything we do. A flurry of Gran Milano here, a drizzle of truffle oil there, a prosecco toast raised to those you love the most. Because the most wonderful time of year deserves a little flair.  Book now at PizzaExpress London Brent Cross Shopping Centre.",
+    "description": "This holiday season, we're adding festive flourishes to everything we do. A flurry of Gran Milano here, a drizzle of truffle oil there, a prosecco toast raised to those you love the most. Because the most wonderful time of year deserves a little flair.  Book now at PizzaExpress Hendon Brent Cross Shopping Centre.",
     "facebookCoverPhoto": {
       "height": 443,
       "url": "http://a.mktgcdn.com/p/XwQTTcMWLSuaRB_wtFqyr_PnCyHQq_r7nnWFYeX-oJM/720x443.jpg",
@@ -114229,7 +114229,7 @@
       "region": "Hampshire"
     },
     "androidAppUrl": "https://play.google.com/store/apps/details?id=com.pizzaexpress.appv2&hl=en_GB",
-    "appleBusinessDescription": "This holiday season, we're adding festive flourishes to everything we do. A flurry of Gran Milano here, a drizzle of truffle oil there, a prosecco toast raised to those you love the most. Because the most wonderful time of year deserves a little flair.  Book now at PizzaExpress Aldershot Westgate Retail Park.",
+    "appleBusinessDescription": "This holiday season, we're adding festive flourishes to everything we do. A flurry of Gran Milano here, a drizzle of truffle oil there, a prosecco toast raised to those you love the most. Because the most wonderful time of year deserves a little flair.  Book now at PizzaExpress Aldershot Westgate Leisure.",
     "appleBusinessId": "1556803643224489984",
     "appleCompanyId": "1447521398695506944",
     "attire": "Casual",
@@ -114241,7 +114241,7 @@
     },
     "c_deliveryModuleTitle": "Delivery",
     "c_displayDescription": "Our lively restaurant in Aldershot's Westgate leisure park is perfect for a quick lunch while sale-shopping  or a romantic evening dinner for 2 when you come to watch a film at the nearby cinema.",
-    "c_displayName": "Aldershot Westgate Retail Park",
+    "c_displayName": "Aldershot Westgate Leisure",
     "c_facebookWebsiteOverride": "https://www.pizzaexpress.com/aldershot?utm_source=GMB&utm_medium=Website&utm_campaign=GMB-WEB-3354-aldershot",
     "c_facilitiesPfM": [
       "Baby Facilities",
@@ -114373,7 +114373,7 @@
       "longitude": -0.759310007095337
     },
     "closed": false,
-    "description": "This holiday season, we're adding festive flourishes to everything we do. A flurry of Gran Milano here, a drizzle of truffle oil there, a prosecco toast raised to those you love the most. Because the most wonderful time of year deserves a little flair.  Book now at PizzaExpress Aldershot Westgate Retail Park.",
+    "description": "This holiday season, we're adding festive flourishes to everything we do. A flurry of Gran Milano here, a drizzle of truffle oil there, a prosecco toast raised to those you love the most. Because the most wonderful time of year deserves a little flair.  Book now at PizzaExpress Aldershot Westgate Leisure.",
     "displayCoordinate": {
       "latitude": 51.24998,
       "longitude": -0.770858
@@ -146749,6 +146749,7 @@
     ],
     "linkedInUrl": "https://www.linkedin.com/company/pizzaexpress",
     "locale": "en-GB",
+    "locationComUrl": "https://location.com/categories/food-and-dining/gb/sry/cranleigh/pizzaexpress-4057760416",
     "logo": {
       "image": {
         "height": 700,
@@ -155203,6 +155204,7 @@
     ],
     "linkedInUrl": "https://www.linkedin.com/company/pizzaexpress",
     "locale": "en-GB",
+    "locationComUrl": "https://location.com/categories/food-and-dining/gb/hrt/stevenage/pizzaexpress-3721354155",
     "logo": {
       "image": {
         "height": 700,
@@ -155643,6 +155645,48 @@
           }
         ]
       },
+      "holidayHours": [
+        {
+          "date": "2026-12-24",
+          "openIntervals": [
+            {
+              "end": "19:00",
+              "start": "11:30"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "isClosed": true
+        },
+        {
+          "date": "2026-12-26",
+          "openIntervals": [
+            {
+              "end": "20:00",
+              "start": "11:30"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "openIntervals": [
+            {
+              "end": "19:00",
+              "start": "11:30"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "openIntervals": [
+            {
+              "end": "19:00",
+              "start": "11:30"
+            }
+          ]
+        }
+      ],
       "monday": {
         "openIntervals": [
           {
@@ -155725,6 +155769,7 @@
     ],
     "linkedInUrl": "https://www.linkedin.com/company/pizzaexpress",
     "locale": "en-GB",
+    "locationComUrl": "https://location.com/categories/food-and-dining/gb/ken/greenhithe/pizzaexpress-258290537",
     "logo": {
       "image": {
         "height": 700,
@@ -155970,42 +156015,6 @@
         "name": "New Year's Day"
       }
     ],
-    "c_infoBanner": {
-      "colour": "Yellow",
-      "description": {
-        "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>We are opening in Leeds The Springs Saturday 12th December. Book your spot now.</span></p>",
-        "json": {
-          "root": {
-            "children": [
-              {
-                "children": [
-                  {
-                    "detail": 0,
-                    "format": 0,
-                    "mode": "normal",
-                    "style": "",
-                    "text": "We are opening in Leeds The Springs Saturday 12th December. Book your spot now.",
-                    "type": "text",
-                    "version": 1
-                  }
-                ],
-                "direction": "ltr",
-                "format": "",
-                "indent": 0,
-                "type": "paragraph",
-                "version": 1
-              }
-            ],
-            "direction": "ltr",
-            "format": "",
-            "indent": 0,
-            "type": "root",
-            "version": 1
-          }
-        }
-      },
-      "title": "Coming soon..."
-    },
     "c_menuDescription": "The home of the famous authentic Romana pizza. Made the Roman way for bigger flavour.",
     "c_menuTitle": "Our menu",
     "c_meta": {
@@ -156014,7 +156023,8 @@
     },
     "c_ordering": {
       "collection": {
-        "collectionAvailable": false
+        "collectionAvailable": true,
+        "collectionURL": "https://order.pizzaexpress.com/collection/menu/3494"
       },
       "delivery": {
         "deliveroo": {
@@ -156024,7 +156034,7 @@
           "justEatAvailable": false
         },
         "pizzaExpressDelivery": {
-          "pizzaExpressDeliveryAvailable": false,
+          "pizzaExpressDeliveryAvailable": true,
           "pizzaExpressDeliveryURL": "https://order.pizzaexpress.com/delivery"
         }
       },
@@ -156041,10 +156051,10 @@
     },
     "c_pagesGallery": [
       {
-        "alternateText": "PizzaExpress Logo",
-        "height": 680,
-        "url": "https://a.mktgcdn.com/p/Zi-zLcxuQY-5dTModif8Sq9cSSJvVwGnv49lib5GBiU/829x680.jpg",
-        "width": 829
+        "alternateText": "PEX Leeds The Springs Interior",
+        "height": 3982,
+        "url": "https://a.mktgcdn.com/p/lOcWpPxkjP5fzAvlcELUHzVpEwPiDmlQB5yvaNRVDXM/5972x3982.jpg",
+        "width": 5972
       }
     ],
     "c_uniqueFooterLinks": [
@@ -156126,7 +156136,12 @@
     "googleWebsiteOverride": "https://locations.pizzaexpress.com/leeds-the-springs-shopping-centre?utm_source=GMB&utm_medium=Website&utm_campaign=GMB-WEB-3494",
     "hours": {
       "friday": {
-        "isClosed": true
+        "openIntervals": [
+          {
+            "end": "22:30",
+            "start": "11:30"
+          }
+        ]
       },
       "holidayHours": [
         {
@@ -156252,6 +156267,7 @@
     ],
     "linkedInUrl": "https://www.linkedin.com/company/pizzaexpress",
     "locale": "en-GB",
+    "locationComUrl": "https://location.com/categories/food-and-dining/gb/yorkshire/leeds/pizzaexpress-2970086594",
     "logo": {
       "image": {
         "height": 700,
@@ -156335,6 +156351,78 @@
           "height": 4649,
           "url": "https://a.mktgcdn.com/p/5aKw4vP-4I7JV4wDzQtq0wOMuYg8UHaca4jRXsiLlwY/6923x4649.jpg",
           "width": 6923
+        }
+      },
+      {
+        "image": {
+          "alternateText": "PEX Leeds The Springs Interior",
+          "height": 3927,
+          "url": "https://a.mktgcdn.com/p/x2hfKUjbjSIwQbgWbSBu_6c9q_H3Ub3E3q6Yekpv-_4/5891x3927.jpg",
+          "width": 5891
+        }
+      },
+      {
+        "image": {
+          "alternateText": "PEX Leeds The Springs Interior",
+          "height": 3986,
+          "url": "https://a.mktgcdn.com/p/GjGzWiLPuom8dvK7wuaKz-OpJNr6gPLHtuamAtITVtQ/5979x3986.jpg",
+          "width": 5979
+        }
+      },
+      {
+        "image": {
+          "alternateText": "PEX Leeds The Springs Interior",
+          "height": 5903,
+          "url": "https://a.mktgcdn.com/p/MZIAxCwIZEm7kPYQZE9f4IOCYCJDq0kvoKPobE1W1xY/3935x5903.jpg",
+          "width": 3935
+        }
+      },
+      {
+        "image": {
+          "alternateText": "PEX Leeds The Springs Interior",
+          "height": 3982,
+          "url": "https://a.mktgcdn.com/p/lOcWpPxkjP5fzAvlcELUHzVpEwPiDmlQB5yvaNRVDXM/5972x3982.jpg",
+          "width": 5972
+        }
+      },
+      {
+        "image": {
+          "alternateText": "PEX Leeds The Springs Interior",
+          "height": 4017,
+          "url": "https://a.mktgcdn.com/p/8AC9RRt3c38wGtXN4LVmxZP-RM4KVOW_nIvfT-TncdQ/6025x4017.jpg",
+          "width": 6025
+        }
+      },
+      {
+        "image": {
+          "alternateText": "PEX Leeds The Springs Interior",
+          "height": 4080,
+          "url": "https://a.mktgcdn.com/p/zX8AhioX24hP5C9zkcglEfw8--ViXieE68rfABfVvkc/6121x4080.jpg",
+          "width": 6121
+        }
+      },
+      {
+        "image": {
+          "alternateText": "PEX Leeds The Springs Exterior",
+          "height": 3720,
+          "url": "https://a.mktgcdn.com/p/_z-uTExnwz0VsCGGsuQgwWP0OZSg12hD1YMGNR0FjSU/5581x3720.jpg",
+          "width": 5581
+        }
+      },
+      {
+        "image": {
+          "alternateText": "PEX Leeds The Springs Interior",
+          "height": 3601,
+          "url": "https://a.mktgcdn.com/p/YkkWKbH3nuKGp1srlUEW4BifO96XC8UNIb7bSJA1-7w/5401x3601.jpg",
+          "width": 5401
+        }
+      },
+      {
+        "image": {
+          "alternateText": "PEX Leeds The Springs Interior",
+          "height": 3924,
+          "url": "https://a.mktgcdn.com/p/mY7mQWkkGjBYzg-2wthMJ1PRwDCVWBu7zhi7JeLwaow/5885x3924.jpg",
+          "width": 5885
         }
       }
     ],
@@ -156748,6 +156836,7 @@
     ],
     "linkedInUrl": "https://www.linkedin.com/company/pizzaexpress",
     "locale": "en-GB",
+    "locationComUrl": "https://location.com/categories/food-and-dining/gb/lnd/london/pizzaexpress-2955975371",
     "logo": {
       "image": {
         "height": 700,
