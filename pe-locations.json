@@ -155529,57 +155529,6 @@
     "androidAppUrl": "https://play.google.com/store/apps/details?id=com.pizzaexpress.appv2&hl=en_GB",
     "appleCompanyId": "1447521398695506944",
     "attire": "Casual",
-    "c_contentBlocks": {
-      "contentBlocks": [
-        {
-          "cTA1": {
-            "label": "Terms & conditions",
-            "link": "https://www.pizzaexpress.com/terms-and-conditions/bluewater-wintergarden-giveaway",
-            "linkType": "URL"
-          },
-          "colourScheme": "White",
-          "description": {
-            "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>To celebrate the opening of our brand new Wintergarden Bluewater Shopping Centre restaurant, we&#39;re giving away 200 Margherita pizzas for collection between 2 - 4pm on Tuesday 15th December 2026. Make sure you come early, we have a feeling they won&#39;t be around for long!</span></p>",
-            "json": {
-              "root": {
-                "children": [
-                  {
-                    "children": [
-                      {
-                        "detail": 0,
-                        "format": 0,
-                        "mode": "normal",
-                        "style": "",
-                        "text": "To celebrate the opening of our brand new Wintergarden Bluewater Shopping Centre restaurant, we're giving away 200 Margherita pizzas for collection between 2 - 4pm on Tuesday 15th December 2026. Make sure you come early, we have a feeling they won't be around for long!",
-                        "type": "text",
-                        "version": 1
-                      }
-                    ],
-                    "direction": "ltr",
-                    "format": "",
-                    "indent": 0,
-                    "type": "paragraph",
-                    "version": 1
-                  }
-                ],
-                "direction": "ltr",
-                "format": "",
-                "indent": 0,
-                "type": "root",
-                "version": 1
-              }
-            }
-          },
-          "image": {
-            "alternateText": "PizzaExpress Margherita Giveaway",
-            "height": 500,
-            "url": "https://a.mktgcdn.com/p/hoAPBpXf4KH0APwjEJ6bpfiGSXmBYdvmywaT0mhYYzM/758x500.jpg",
-            "width": 758
-          },
-          "title": "Free Pizzas for Bluewater"
-        }
-      ]
-    },
     "c_deliveryModuleBody": "This restaurant doesn't offer delivery, but there could be another one close by that does. Search below to see what's available.",
     "c_deliveryModuleImage": {
       "height": 600,
@@ -155599,9 +155548,10 @@
       "WiFi"
     ],
     "c_facilitiesPhotoPfm": {
-      "height": 680,
-      "url": "https://a.mktgcdn.com/p/Zi-zLcxuQY-5dTModif8Sq9cSSJvVwGnv49lib5GBiU/829x680.jpg",
-      "width": 829
+      "alternateText": "PizzaExpress Wintergarden Bluewater Shopping Centre Interior",
+      "height": 8209,
+      "url": "https://a.mktgcdn.com/p/qkYwDDuEcNjbQYo9vfhhQKK9dL3naCuoTv-pPjbuN6A/5473x8209.jpg",
+      "width": 5473
     },
     "c_googleMenuWebsiteOverride": "https://www.pizzaexpress.com/restaurant-menu/wintergarden-bluewater-shopping-centre?utm_source=GMB&utm_medium=Menu&utm_campaign=GMB-MEN-3493",
     "c_googleOrderWebsiteOverride": "https://order.pizzaexpress.com/collection/menu/3493?utm_source=GMB&utm_medium=Order&utm_campaign=GMB-ORD-3493",
@@ -155663,9 +155613,10 @@
     },
     "c_pagesGallery": [
       {
-        "height": 680,
-        "url": "https://a.mktgcdn.com/p/Zi-zLcxuQY-5dTModif8Sq9cSSJvVwGnv49lib5GBiU/829x680.jpg",
-        "width": 829
+        "alternateText": "PizzaExpress Wintergarden Bluewater Shopping Centre Interior",
+        "height": 8209,
+        "url": "https://a.mktgcdn.com/p/qkYwDDuEcNjbQYo9vfhhQKK9dL3naCuoTv-pPjbuN6A/5473x8209.jpg",
+        "width": 5473
       }
     ],
     "c_uniqueFooterLinks": [
@@ -155967,6 +155918,51 @@
           "height": 4649,
           "url": "https://a.mktgcdn.com/p/5aKw4vP-4I7JV4wDzQtq0wOMuYg8UHaca4jRXsiLlwY/6923x4649.jpg",
           "width": 6923
+        }
+      },
+      {
+        "description": "PizzaExpress Wintergarden Bluewater Shopping Centre Interior",
+        "image": {
+          "alternateText": "PizzaExpress Wintergarden Bluewater Shopping Centre Interior",
+          "height": 5504,
+          "url": "https://a.mktgcdn.com/p/hkbEuf947M8RQ9AZxULDNrQtse8NSfOZSlW9KNeBAjg/8256x5504.jpg",
+          "width": 8256
+        }
+      },
+      {
+        "description": "PizzaExpress Wintergarden Bluewater Shopping Centre Interior",
+        "image": {
+          "alternateText": "PizzaExpress Wintergarden Bluewater Shopping Centre Interior",
+          "height": 8209,
+          "url": "https://a.mktgcdn.com/p/qkYwDDuEcNjbQYo9vfhhQKK9dL3naCuoTv-pPjbuN6A/5473x8209.jpg",
+          "width": 5473
+        }
+      },
+      {
+        "description": "PizzaExpress Wintergarden Bluewater Shopping Centre Interior",
+        "image": {
+          "alternateText": "PizzaExpress Wintergarden Bluewater Shopping Centre Interior",
+          "height": 8256,
+          "url": "https://a.mktgcdn.com/p/rFcHIscpjeEPKDTEwCgTfD3MeG6Yk8-fnZJS5dsOjjg/5504x8256.jpg",
+          "width": 5504
+        }
+      },
+      {
+        "description": "PizzaExpress Wintergarden Bluewater Shopping Centre Interior",
+        "image": {
+          "alternateText": "PizzaExpress Wintergarden Bluewater Shopping Centre Interior",
+          "height": 5149,
+          "url": "https://a.mktgcdn.com/p/h_SMvR3pSM5HYBvEGyjPonYgbWZg90g-0UMhKOJYMMU/7723x5149.jpg",
+          "width": 7723
+        }
+      },
+      {
+        "description": "PizzaExpress Wintergarden Bluewater Shopping Centre Interior",
+        "image": {
+          "alternateText": "PizzaExpress Wintergarden Bluewater Shopping Centre Interior",
+          "height": 5504,
+          "url": "https://a.mktgcdn.com/p/H5FNftjF8RWwlZPjyRxLO82vBeqdrEJ517QUIbPXtCo/8256x5504.jpg",
+          "width": 8256
         }
       }
     ],
