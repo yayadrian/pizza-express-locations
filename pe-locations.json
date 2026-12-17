@@ -117231,6 +117231,10 @@
       "description": "We're open.",
       "url": "http://www.pizzaexpress.com/?utm_source=GMB-FTM"
     },
+    "geocodedCoordinate": {
+      "latitude": 53.7464831,
+      "longitude": -1.647285
+    },
     "googleAccountId": "107656944914058295004",
     "googleCid": "16116034327684504495",
     "googleCoverPhoto": {
@@ -117547,8 +117551,8 @@
     },
     "yearEstablished": 1965,
     "yextDisplayCoordinate": {
-      "latitude": 53.74588112381501,
-      "longitude": -1.649245655208007
+      "latitude": 53.7464831,
+      "longitude": -1.647285
     },
     "yextRoutableCoordinate": {
       "latitude": 53.7459016,
@@ -156021,57 +156025,6 @@
     "androidAppUrl": "https://play.google.com/store/apps/details?id=com.pizzaexpress.appv2&hl=en_GB",
     "appleCompanyId": "1447521398695506944",
     "attire": "Casual",
-    "c_contentBlocks": {
-      "contentBlocks": [
-        {
-          "cTA1": {
-            "label": "Terms & conditions",
-            "link": "https://www.pizzaexpress.com/terms-and-conditions/the-springs-giveaway",
-            "linkType": "URL"
-          },
-          "colourScheme": "White",
-          "description": {
-            "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>To celebrate the opening of our brand new Leeds The Springs Shopping Centre restaurant, we&#39;re giving away 100 Margherita pizzas for collection between 11am - 12pm on Wednesday 16th December 2026. Make sure you come early, we have a feeling they won&#39;t be around for long!</span></p>",
-            "json": {
-              "root": {
-                "children": [
-                  {
-                    "children": [
-                      {
-                        "detail": 0,
-                        "format": 0,
-                        "mode": "normal",
-                        "style": "",
-                        "text": "To celebrate the opening of our brand new Leeds The Springs Shopping Centre restaurant, we're giving away 100 Margherita pizzas for collection between 11am - 12pm on Wednesday 16th December 2026. Make sure you come early, we have a feeling they won't be around for long!",
-                        "type": "text",
-                        "version": 1
-                      }
-                    ],
-                    "direction": "ltr",
-                    "format": "",
-                    "indent": 0,
-                    "type": "paragraph",
-                    "version": 1
-                  }
-                ],
-                "direction": "ltr",
-                "format": "",
-                "indent": 0,
-                "type": "root",
-                "version": 1
-              }
-            }
-          },
-          "image": {
-            "alternateText": "PizzaExpress Margherita Giveaway Leeds",
-            "height": 500,
-            "url": "https://a.mktgcdn.com/p/hoAPBpXf4KH0APwjEJ6bpfiGSXmBYdvmywaT0mhYYzM/758x500.jpg",
-            "width": 758
-          },
-          "title": "Free Pizzas for Leeds The Springs"
-        }
-      ]
-    },
     "c_deliveryModuleBody": "Enjoy all your favourites delivered to your door via our own delivery service, Deliveroo, Uber Eats, or Just Eat.",
     "c_deliveryModuleImage": {
       "height": 600,
@@ -156600,57 +156553,6 @@
     "androidAppUrl": "https://play.google.com/store/apps/details?id=com.pizzaexpress.appv2&hl=en_GB",
     "appleCompanyId": "1447521398695506944",
     "attire": "Casual",
-    "c_contentBlocks": {
-      "contentBlocks": [
-        {
-          "cTA1": {
-            "label": "Terms & conditions",
-            "link": "https://www.pizzaexpress.com/terms-and-conditions/brunswick-giveaway",
-            "linkType": "URL"
-          },
-          "colourScheme": "White",
-          "description": {
-            "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>To celebrate the opening of our brand new London Brunswick Centre restaurant, we’re giving away 200 Margherita pizzas for collection between 2-4pm on Tuesday 8th December 2026. Make sure you come early, we have a feeling they won’t be around for long!</span></p>",
-            "json": {
-              "root": {
-                "children": [
-                  {
-                    "children": [
-                      {
-                        "detail": 0,
-                        "format": 0,
-                        "mode": "normal",
-                        "style": "",
-                        "text": "To celebrate the opening of our brand new London Brunswick Centre restaurant, we’re giving away 200 Margherita pizzas for collection between 2-4pm on Tuesday 8th December 2026. Make sure you come early, we have a feeling they won’t be around for long!",
-                        "type": "text",
-                        "version": 1
-                      }
-                    ],
-                    "direction": "ltr",
-                    "format": "",
-                    "indent": 0,
-                    "type": "paragraph",
-                    "version": 1
-                  }
-                ],
-                "direction": "ltr",
-                "format": "",
-                "indent": 0,
-                "type": "root",
-                "version": 1
-              }
-            }
-          },
-          "image": {
-            "alternateText": "PizzaExpress Margherita",
-            "height": 500,
-            "url": "https://a.mktgcdn.com/p/hoAPBpXf4KH0APwjEJ6bpfiGSXmBYdvmywaT0mhYYzM/758x500.jpg",
-            "width": 758
-          },
-          "title": "Free Pizzas for Brunswick Centre"
-        }
-      ]
-    },
     "c_deliveryModuleBody": "This restaurant doesn't offer delivery, but there could be another one close by that does. Search below to see what's available.",
     "c_deliveryModuleImage": {
       "height": 600,
