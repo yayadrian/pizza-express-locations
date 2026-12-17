@@ -1,4 +1,7 @@
 # pizza-express-locations
+
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=pizza-express)
+
 Git-scraping of Pizza Express locations
 
 The daily GitHub Actions workflow follows the public sitemap at
