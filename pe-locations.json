@@ -19338,12 +19338,8 @@
         "width": 829
       }
     ],
-    "c_promoDescription1": {
-      "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>We’re based right at the heart of the action — and just a 4-minute walk from Stratford Station. If you’re driving in, you can find parking just a 6-minute walk away at Stratford Multi-Storey Car Park. </span></p>"
-    },
-    "c_promoDescription2": {
-      "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>Just moments from Theatre Royal Stratford East, Stratford Picturehouse and Stratford Shopping Centre, we’re perfectly placed for a pre-theatre meal or a well-earned treat after a day of shopping. We’re also just an 8-minute walk from Westfield Stratford City and Queen Elizabeth Olympic Park. One thing’s for certain — you’ll never be bored.   </span></p>"
-    },
+    "c_promoDescriptionText1": "We’re based right at the heart of the action — and just a 4-minute walk from Stratford Station. If you’re driving in, you can find parking just a 6-minute walk away at Stratford Multi-Storey Car Park.",
+    "c_promoDescriptionText2": "Just moments from Theatre Royal Stratford East, Stratford Picturehouse and Stratford Shopping Centre, we’re perfectly placed for a pre-theatre meal or a well-earned treat after a day of shopping. We’re also just an 8-minute walk from Westfield Stratford City and Queen Elizabeth Olympic Park. One thing’s for certain — you’ll never be bored.",
     "c_promoTitle1": "How to find us?",
     "c_promoTitle2": "What's around?",
     "c_uniqueFooterLinks": [
@@ -28283,12 +28279,8 @@
         "width": 829
       }
     ],
-    "c_promoDescription1": {
-      "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>We’re based right around the corner from Pimlico Underground Station — just a 4-minute walk, to be exact. Nearby parking can be found at Q-Park Pimlico, which is an 11-minute walk away.  </span></p>"
-    },
-    "c_promoDescription2": {
-      "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>We’re perfectly placed for a picturesque stroll down the Thames or a visit to the nearby Tate Britain — which is only a 12-minute walk away.  </span></p>"
-    },
+    "c_promoDescriptionText1": "We’re based right around the corner from Pimlico Underground Station — just a 4-minute walk, to be exact. Nearby parking can be found at Q-Park Pimlico, which is an 11-minute walk away.",
+    "c_promoDescriptionText2": "We’re perfectly placed for a picturesque stroll down the Thames or a visit to the nearby Tate Britain — which is only a 12-minute walk away.",
     "c_promoTitle1": "How to find us?",
     "c_promoTitle2": "What's around?",
     "c_uniqueFooterLinks": [
@@ -70445,6 +70437,46 @@
     "c_deliveryModuleTitle": "Delivery",
     "c_displayDescription": "High ceilings. Hand-stretched dough. Al fresco dining when the London fog lifts. It doesn’t get much better than that. Whether you’re in need of a leisurely break from sightseeing, a quick lunch or a well-earned after work dinner, our marble tables are set.",
     "c_displayName": "London Millbank",
+    "c_fAQsFieldPages": {
+      "fAQs": [
+        {
+          "answer": "Book online through the PizzaExpress website or app, or call PizzaExpress London Millbank on 020 7976 6214. Groups of 7 or more need a pre-order (see below).",
+          "question": "How do I book a table at PizzaExpress London Millbank?"
+        },
+        {
+          "answer": "If you need to change or cancel your booking, you can manage it using the link in your booking confirmation email. If you’re unable to make the change online, contact the restaurant or the PizzaExpress Customer Service team for help. For groups of 7 or more, or corporate bookings, different cancellation terms may apply.",
+          "question": "How do I change or cancel my PizzaExpress booking?"
+        },
+        {
+          "answer": "Yes. PizzaExpress offers a range of vegetarian and vegan options, including starters, pizzas and desserts. Check the latest menu to see the full range of vegetarian and vegan dishes available.",
+          "question": "Does PizzaExpress London Millbank have vegetarian and vegan options?"
+        },
+        {
+          "answer": "Yes. Gluten-free dishes are marked GF on the menu and are accredited by Coeliac UK. Classic and Romana pizzas can be made on a gluten-free base. Let your server know you need gluten-free when you order.",
+          "question": "Does PizzaExpress London Millbank offer gluten-free options?"
+        },
+        {
+          "answer": "You can find detailed allergen information on our Allergens & Nutritionals page, where you can download the latest allergen, nutritional and ingredients guides for PizzaExpress dishes.",
+          "question": "Where can I find PizzaExpress allergen information?"
+        },
+        {
+          "answer": "Yes. The Piccolo menu is a three-course kids’ meal with Dough Balls, a pizza, pasta or salad, a dessert and a Bambinoccino, plus an activity pack. It’s designed for children aged 12 and under, and Piccolo pizzas can be made vegan.",
+          "question": "Does PizzaExpress London Millbank have a kids' menu?"
+        },
+        {
+          "answer": "Yes. PizzaExpress welcomes group bookings, subject to availability. For larger groups, you may be asked to confirm guest numbers or provide a pre-order ahead of your visit.",
+          "question": "Can I book PizzaExpress London Millbank for a large group?"
+        },
+        {
+          "answer": "PizzaExpress currently holds booked tables for 15 minutes after the reservation time. If you think you'll be late, it is best to contact the restaurant.",
+          "question": "What happens if I'm late for my PizzaExpress booking?"
+        },
+        {
+          "answer": "Assistance dogs are welcome in all PizzaExpress restaurants. Other well-behaved dogs may be welcome in outdoor seating areas at the restaurant manager’s discretion, where the outdoor area can be accessed without entering the restaurant. We recommend contacting the restaurant before your visit to check.",
+          "question": "Can I bring my dog to PizzaExpress London Millbank?"
+        }
+      ]
+    },
     "c_facebookWebsiteOverride": "https://www.pizzaexpress.com/millbank?utm_source=GMB&utm_medium=Website&utm_campaign=GMB-WEB-3210-millbank",
     "c_facilitiesPfM": [
       "Baby Facilities",
@@ -70528,12 +70560,8 @@
         "width": 829
       }
     ],
-    "c_promoDescription1": {
-      "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>Nearby transport links include Westminster, St James’s Park and Pimlico Underground Stations — each are a 12-minute walk away.  </span></p>"
-    },
-    "c_promoDescription2": {
-      "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>Just moments from the world-famous Tate Britain, and a 13-minute walk from Westminster Abbey, the Houses of Parliament and Big Ben, we couldn’t be closer to the action. If you’re on your best behaviour, you can even take a stroll past the MI5 building next door.  </span></p>"
-    },
+    "c_promoDescriptionText1": "Nearby transport links include Westminster, St James’s Park and Pimlico Underground Stations — each are a 12-minute walk away.",
+    "c_promoDescriptionText2": "Just moments from the world-famous Tate Britain, and a 13-minute walk from Westminster Abbey, the Houses of Parliament and Big Ben, we couldn’t be closer to the action. If you’re on your best behaviour, you can even take a stroll past the MI5 building next door.",
     "c_promoTitle1": "How to find us?",
     "c_promoTitle2": "What's around?",
     "c_uniqueFooterLinks": [
@@ -120860,12 +120888,8 @@
         "width": 829
       }
     ],
-    "c_promoDescription1": {
-      "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>Getting here couldn’t be easier. You can find us just a 5-minute walk from New Malden Station, or a 3-minute walk from Blagdon Road Car Park.  </span></p>"
-    },
-    "c_promoDescription2": {
-      "html": "<p dir=\"ltr\" style=\"font-size: 14.67px; font-weight: 400; line-height: 18.67px; color: rgb(0, 0, 0); margin: 0; padding: 3px 2px 3px 2px; position: relative;\"><span>We’re also only a stone’s throw from local landmarks like Beverly Park and Malden Golf Club, so spend some time soaking in the area’s unique cultural heritage or head to nearby Wimbledon or Richmond Park for a slice of iconic London. </span></p>"
-    },
+    "c_promoDescriptionText1": "Getting here couldn’t be easier. You can find us just a 5-minute walk from New Malden Station, or a 3-minute walk from Blagdon Road Car Park",
+    "c_promoDescriptionText2": "We’re also only a stone’s throw from local landmarks like Beverly Park and Malden Golf Club, so spend some time soaking in the area’s unique cultural heritage or head to nearby Wimbledon or Richmond Park for a slice of iconic London.",
     "c_promoTitle1": "How to find us?",
     "c_promoTitle2": "What's around?",
     "c_uniqueFooterLinks": [
