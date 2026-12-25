@@ -112805,7 +112805,7 @@
           "date": "2026-12-24",
           "openIntervals": [
             {
-              "end": "18:30",
+              "end": "18:00",
               "start": "11:30"
             }
           ]
@@ -112818,7 +112818,7 @@
           "date": "2026-12-26",
           "openIntervals": [
             {
-              "end": "21:30",
+              "end": "21:00",
               "start": "11:30"
             }
           ]
@@ -112827,7 +112827,7 @@
           "date": "2026-12-31",
           "openIntervals": [
             {
-              "end": "18:30",
+              "end": "18:00",
               "start": "11:30"
             }
           ]
@@ -156724,8 +156724,8 @@
     },
     "facebookWebsiteOverride": "https://locations.pizzaexpress.com/london-brunswick-centre?utm_source=GMB&utm_medium=Website&utm_campaign=GMB-WEB-3495-london-brunswick-centre",
     "geocodedCoordinate": {
-      "latitude": 51.5238323,
-      "longitude": -0.1240952
+      "latitude": 51.523558,
+      "longitude": -0.1235576
     },
     "googleAccountId": "107656944914058295004",
     "googleCid": "12919363865828041595",
@@ -161703,23 +161703,48 @@
       "holidayHours": [
         {
           "date": "2026-12-24",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "22:00",
+              "start": "11:30"
+            }
+          ]
         },
         {
           "date": "2026-12-25",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "22:00",
+              "start": "11:30"
+            }
+          ]
         },
         {
           "date": "2026-12-26",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "22:00",
+              "start": "11:30"
+            }
+          ]
         },
         {
           "date": "2026-12-31",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "22:00",
+              "start": "11:30"
+            }
+          ]
         },
         {
           "date": "2027-01-01",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "22:00",
+              "start": "11:30"
+            }
+          ]
         }
       ],
       "monday": {
@@ -162198,7 +162223,12 @@
       "holidayHours": [
         {
           "date": "2026-12-24",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "22:00",
+              "start": "11:30"
+            }
+          ]
         },
         {
           "date": "2026-12-25",
@@ -162206,15 +162236,30 @@
         },
         {
           "date": "2026-12-26",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "22:00",
+              "start": "11:30"
+            }
+          ]
         },
         {
           "date": "2026-12-31",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "22:00",
+              "start": "11:30"
+            }
+          ]
         },
         {
           "date": "2027-01-01",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "22:00",
+              "start": "11:30"
+            }
+          ]
         }
       ],
       "monday": {
@@ -162692,7 +162737,12 @@
       "holidayHours": [
         {
           "date": "2026-12-24",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "20:00",
+              "start": "11:30"
+            }
+          ]
         },
         {
           "date": "2026-12-25",
@@ -162700,15 +162750,30 @@
         },
         {
           "date": "2026-12-26",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "21:00",
+              "start": "11:30"
+            }
+          ]
         },
         {
           "date": "2026-12-31",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "20:00",
+              "start": "11:30"
+            }
+          ]
         },
         {
           "date": "2027-01-01",
-          "isClosed": true
+          "openIntervals": [
+            {
+              "end": "21:00",
+              "start": "11:30"
+            }
+          ]
         }
       ],
       "monday": {
