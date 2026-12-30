@@ -19180,7 +19180,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=1541"
+      "url": "https://www.pizzaexpress.com/booking/tonbridge-high-street"
     },
     "routableCoordinate": {
       "latitude": 51.19563983769061,
@@ -31309,7 +31309,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=191"
+      "url": "https://www.pizzaexpress.com/booking/clapham-lavender-hill"
     },
     "services": [
       "Reservation",
@@ -36517,7 +36517,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=2021"
+      "url": "https://www.pizzaexpress.com/booking/caterham-croydon-road"
     },
     "routableCoordinate": {
       "latitude": 51.28272283468909,
@@ -50468,7 +50468,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=2531"
+      "url": "https://www.pizzaexpress.com/booking/leeds-street-lane"
     },
     "services": [
       "Reservation",
@@ -65935,7 +65935,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=3081"
+      "url": "https://www.pizzaexpress.com/booking/alton-market-square"
     },
     "services": [
       "Reservation",
@@ -91096,7 +91096,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=3284"
+      "url": "https://www.pizzaexpress.com/booking/bristol-harbourside"
     },
     "services": [
       "Reservation",
@@ -93184,7 +93184,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=3292"
+      "url": "https://www.pizzaexpress.com/booking/coventry-belgrade-plaza"
     },
     "services": [
       "Reservation",
@@ -96429,7 +96429,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=3304"
+      "url": "https://www.pizzaexpress.com/booking/gloucester-quays-designer-outlet"
     },
     "services": [
       "Reservation",
@@ -97489,7 +97489,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=3307"
+      "url": "https://www.pizzaexpress.com/booking/castleford-xscape"
     },
     "services": [
       "Reservation",
@@ -107838,7 +107838,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=3332"
+      "url": "https://www.pizzaexpress.com/booking/manchester-oxford-street"
     },
     "services": [
       "Reservation",
@@ -122970,7 +122970,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=3380"
+      "url": "https://www.pizzaexpress.com/booking/tamworth-ventura-court"
     },
     "routableCoordinate": {
       "latitude": 52.626698386956974,
@@ -125803,7 +125803,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=3386"
+      "url": "https://www.pizzaexpress.com/booking/epping-high-street"
     },
     "services": [
       "Reservation",
@@ -147614,7 +147614,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": false,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=3471"
+      "url": "https://www.pizzaexpress.com/booking/maidstone-earl-street"
     },
     "routableCoordinate": {
       "latitude": 51.27460303085492,
@@ -161468,7 +161468,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=411"
+      "url": "https://www.pizzaexpress.com/booking/camberley-park-street"
     },
     "services": [
       "Reservation",
@@ -166719,7 +166719,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=461"
+      "url": "https://www.pizzaexpress.com/booking/canterbury-best-lane"
     },
     "services": [
       "Reservation",
@@ -173826,7 +173826,7 @@
     "reservationUrl": {
       "displayUrl": "https://www.pizzaexpress.com/book",
       "preferDisplayUrl": true,
-      "url": "https://www.pizzaexpress.com/book?restaurantId=601"
+      "url": "https://www.pizzaexpress.com/booking/walton-on-thames-the-heart"
     },
     "services": [
       "Reservation",
