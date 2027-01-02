@@ -203,15 +203,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -722,15 +713,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -1230,15 +1212,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -1737,15 +1710,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -2220,15 +2184,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -2779,15 +2734,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -3290,15 +3236,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -3905,15 +3842,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -4348,15 +4276,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -4786,15 +4705,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -5308,15 +5218,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -5751,15 +5652,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -6261,10 +6153,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -6912,15 +6800,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -7438,15 +7317,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -7886,15 +7756,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -8412,15 +8273,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -8899,15 +8751,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -9415,15 +9258,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -9961,15 +9795,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -10520,15 +10345,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -11064,15 +10880,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -11613,15 +11420,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -12061,15 +11859,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -12598,15 +12387,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -13168,15 +12948,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "22:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -13760,15 +13531,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -14309,15 +14071,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -14798,15 +14551,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -15251,15 +14995,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -15747,15 +15482,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -16262,15 +15988,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -16800,15 +16517,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -17285,15 +16993,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -17831,15 +17530,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -18425,15 +18115,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -18971,15 +18652,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -19505,15 +19177,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -19992,10 +19655,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -20550,15 +20209,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "22:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -21038,15 +20688,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -21573,15 +21214,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -22117,15 +21749,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -22658,15 +22281,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -23143,10 +22757,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -23802,15 +23412,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -24284,15 +23885,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -24789,15 +24381,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -25227,10 +24810,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -25701,15 +25280,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -26202,10 +25772,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -26707,15 +26273,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -27248,15 +26805,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -27693,10 +27241,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -28233,15 +27777,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -28783,15 +28318,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -29274,15 +28800,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -29703,15 +29220,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -30224,15 +29732,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -30792,15 +30291,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -31414,15 +30904,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -31895,15 +31376,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -32339,15 +31811,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -32824,15 +32287,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -33326,15 +32780,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "22:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -33865,15 +33310,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -34394,15 +33830,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -34875,15 +34302,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -35361,15 +34779,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -35882,15 +35291,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -36363,15 +35763,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -36877,10 +36268,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "isClosed": true
         },
@@ -37353,15 +36740,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -37876,15 +37254,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "17:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -38359,15 +37728,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -38880,10 +38240,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -39330,15 +38686,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -39864,15 +39211,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -40413,15 +39751,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -40902,15 +40231,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -41408,15 +40728,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -41919,15 +41230,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -42432,15 +41734,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -42918,15 +42211,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -43375,10 +42659,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -43901,10 +43181,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -44455,15 +43731,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -44996,15 +44263,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -45419,15 +44677,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -45940,15 +45189,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -46420,15 +45660,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -46891,15 +46122,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:30",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -47393,15 +46615,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -47879,15 +47092,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -48438,15 +47642,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -49012,15 +48207,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -49464,15 +48650,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -50023,15 +49200,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -51121,10 +50289,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -51687,15 +50851,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -52247,15 +51402,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -52700,15 +51846,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -53294,15 +52431,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -53887,15 +53015,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "22:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -54455,15 +53574,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -54992,15 +54102,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -55422,15 +54523,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -55990,10 +55082,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -56564,15 +55652,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -57062,15 +56141,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -57516,15 +56586,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -57999,10 +57060,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -58556,15 +57613,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -59089,15 +58137,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -59545,15 +58584,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -60058,10 +59088,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -60556,15 +59582,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -61126,10 +60143,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -61710,15 +60723,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -62327,15 +61331,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -62913,15 +61908,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -63452,15 +62438,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -64018,15 +62995,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -64595,15 +63563,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -65081,15 +64040,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -65649,15 +64599,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -66299,10 +65240,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "isClosed": true
         },
@@ -66849,15 +65786,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -67334,10 +66262,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -67906,15 +66830,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -68372,15 +67287,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -68980,10 +67886,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -69561,15 +68463,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "22:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -70116,15 +69009,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -70723,15 +69607,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -71321,15 +70196,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -71784,15 +70650,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -72413,15 +71270,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -72956,15 +71804,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -73465,15 +72304,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -73926,15 +72756,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -74353,10 +73174,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -74933,15 +73750,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -75382,15 +74190,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -75962,15 +74761,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -76397,15 +75187,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -76852,15 +75633,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -77420,15 +76192,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -77999,15 +76762,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -78479,15 +77233,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -79046,15 +77791,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -79460,15 +78196,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -80043,15 +78770,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -80549,15 +79267,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -81106,15 +79815,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -81680,15 +80380,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -82159,15 +80850,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -82614,15 +81296,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "22:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -83176,15 +81849,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:30",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -83737,15 +82401,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -84210,15 +82865,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -84784,15 +83430,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -85309,15 +83946,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -85894,15 +84522,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -86451,15 +85070,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -86963,15 +85573,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -87474,15 +86075,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -88047,15 +86639,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -88556,15 +87139,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -89162,15 +87736,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -89702,10 +88267,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -90114,15 +88675,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -90650,15 +89202,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -91179,15 +89722,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -91744,15 +90278,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -92314,15 +90839,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -92834,15 +91350,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -93283,15 +91790,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -93893,15 +92391,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -94365,15 +92854,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -94895,15 +93375,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -95395,15 +93866,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -95825,15 +94287,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -96252,15 +94705,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:30",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -96809,10 +95253,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -97374,15 +95814,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -97883,15 +96314,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -98386,15 +96808,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -98949,15 +97362,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -99451,15 +97855,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -100015,15 +98410,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -100620,15 +99006,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -101148,15 +99525,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -101728,15 +100096,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -102319,15 +100678,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -102801,15 +101151,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -103303,15 +101644,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -103861,15 +102193,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -104357,15 +102680,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -104930,15 +103244,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -105507,15 +103812,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -106004,15 +104300,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -106456,15 +104743,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -106962,15 +105240,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -107453,15 +105722,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -107985,15 +106245,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -108455,15 +106706,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -109000,15 +107242,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -109543,15 +107776,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -110099,15 +108323,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -110661,15 +108876,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -111299,15 +109505,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -111785,10 +109982,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -112325,15 +110518,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -112897,15 +111081,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -113455,15 +111630,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -114031,10 +112197,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -114484,15 +112646,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -114984,10 +113137,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -115498,15 +113647,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -116030,15 +114170,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -116624,15 +114755,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -117104,15 +115226,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -117558,15 +115671,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -118094,15 +116198,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -118649,15 +116744,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -119242,15 +117328,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -119808,15 +117885,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -120281,15 +118349,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -120820,10 +118879,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -121366,15 +119421,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -121943,15 +119989,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -122472,10 +120509,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -123041,15 +121074,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -123609,15 +121633,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -124125,15 +122140,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -124712,15 +122718,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -125191,15 +123188,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -125760,15 +123748,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -126297,15 +124276,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -126892,15 +124862,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -127333,15 +125294,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -127815,15 +125767,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -128376,15 +126319,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -128861,15 +126795,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -129431,15 +127356,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -129986,15 +127902,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -130567,15 +128474,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -131116,15 +129014,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -131690,15 +129579,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -132261,15 +130141,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -132800,10 +130671,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -133328,15 +131195,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -133822,15 +131680,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -134307,15 +132156,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -134822,15 +132662,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -135381,15 +133212,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -135963,15 +133785,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -136574,10 +134387,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -137104,15 +134913,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -137701,15 +135501,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -138207,15 +135998,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -138708,15 +136490,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -139220,15 +136993,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "22:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -139774,10 +137538,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -140300,15 +138060,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -140804,10 +138555,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -141266,15 +139013,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -141741,15 +139479,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -142176,15 +139905,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -142692,15 +140412,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -143263,10 +140974,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -143797,15 +141504,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:30",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -144333,15 +142031,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -144744,15 +142433,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -145226,15 +142906,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -145613,15 +143284,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -146056,15 +143718,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:30",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -146431,15 +144084,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -146989,15 +144633,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -147464,15 +145099,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:30",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -147948,15 +145574,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -148436,15 +146053,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -148934,15 +146542,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -149472,15 +147071,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -149990,15 +147580,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -150529,15 +148110,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -151029,15 +148601,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -151510,10 +149073,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "isClosed": true
@@ -152000,15 +149559,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -152478,15 +150028,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -152983,15 +150524,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -153495,15 +151027,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -154135,10 +151658,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -154646,10 +152165,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -155168,10 +152683,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -155676,15 +153187,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:30",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -156223,15 +153725,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -156794,15 +154287,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -157363,15 +154847,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -157821,15 +155296,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "22:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -158324,15 +155790,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "22:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -158824,15 +156281,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -159391,15 +156839,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -159963,10 +157402,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "isClosed": true
         },
@@ -160473,15 +157908,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "01:00",
-              "start": "11:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -160965,15 +158391,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "01:00",
-              "start": "11:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -161448,15 +158865,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "01:00",
-              "start": "11:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -161948,15 +159356,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -162516,15 +159915,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "18:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -162961,15 +160351,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "22:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -163557,15 +160938,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -164135,15 +161507,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -164678,10 +162041,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -165173,15 +162532,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -165602,15 +162952,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -166178,15 +163519,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -166739,15 +164071,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:30",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -167169,15 +164492,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -167685,15 +164999,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -168199,15 +165504,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -168752,15 +166048,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -169357,10 +166644,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "isClosed": true
         },
@@ -169895,15 +167178,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -170471,15 +167745,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -170951,15 +168216,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -171445,15 +168701,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -172019,15 +169266,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -172597,15 +169835,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -173158,15 +170387,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -173729,15 +170949,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -174261,15 +171472,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -174747,15 +171949,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -175318,15 +172511,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -175881,15 +173065,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:30",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -176458,15 +173633,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -177030,15 +174196,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:30",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -177604,15 +174761,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -178085,15 +175233,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -178632,15 +175771,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "19:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -179175,15 +176305,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -179658,15 +176779,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "21:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -180217,15 +177329,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "12:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
@@ -180792,10 +177895,6 @@
       },
       "holidayHours": [
         {
-          "date": "2026-12-26",
-          "isClosed": true
-        },
-        {
           "date": "2026-12-31",
           "openIntervals": [
             {
@@ -181287,15 +178386,6 @@
         ]
       },
       "holidayHours": [
-        {
-          "date": "2026-12-26",
-          "openIntervals": [
-            {
-              "end": "20:00",
-              "start": "11:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-31",
           "openIntervals": [
